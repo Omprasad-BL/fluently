@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ConfirmDialog } from "@/components/confirm-dialog";
+import Image from "next/image";
 
 interface User {
   userId: string;
@@ -83,7 +84,7 @@ export default function AdminUsersPage() {
             {users.map((u) => (
               <tr key={u.userId} className="hover:bg-gray-50">
                 <td className="p-2 border">
-                  <img
+                  <Image
                     src={u.userImageSrc}
                     alt="avatar"
                     className="w-8 h-8 rounded-full"

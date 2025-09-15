@@ -1,4 +1,5 @@
 "use client"
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
@@ -9,7 +10,7 @@ export default function NotFound() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 px-4 text-center">
       {/* 🔽 Replace `YOUR_IMAGE_SRC_HERE` with your SVG/PNG */}
-      <img
+      <Image
         src="/404.svg"
         alt="Not Found Illustration"
         className="w-72 h-72 object-contain mb-6"

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ConfirmDialog } from "@/components/confirm-dialog";
+import Image from "next/image";
 
 interface Course {
   id: number;
@@ -90,7 +91,7 @@ export default function AdminCoursesPage() {
                   className="hover:bg-gray-50 transition-colors"
                 >
                   <td className="px-4 py-3 border-b align-middle">
-                    <img
+                    <Image
                       src={course.imageSrc}
                       alt="course"
                       className="w-10 h-10 rounded object-cover"

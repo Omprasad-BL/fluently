@@ -39,10 +39,10 @@ export const ExitModel = () => {
             />
           </div>
           <DialogTitle className="text-center font-bold text-2xl">
-            Wait, Don't go!
+            Wait, Don&apos;t go!
           </DialogTitle>
           <DialogDescription className="text-center text-base">
-            Your're are about to leave the lesson. Are you sure?
+            Your&apos;re are about to leave the lesson. Are you sure?
           </DialogDescription>
         </DialogHeader>
         <DialogFooter className="mb-4">

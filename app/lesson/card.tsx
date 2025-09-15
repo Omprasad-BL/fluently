@@ -97,6 +97,7 @@
 
 import { challenges } from "@/db/schema";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 import { useCallback, useState } from "react";
 import { useKey } from "react-use";
 
@@ -198,7 +199,7 @@ export const Card = ({
       {/* {audio} */}
       {imageSrc && (
         <div className="relative aspect-square mb-4 max-h-[80px] lg:max-h-[150px] w-full ">
-          <img src={imageSrc} alt={text} className="object-cover w-full h-full" />
+          <Image src={imageSrc} alt={text} className="object-cover w-full h-full" />
         </div>
       )}
       <div

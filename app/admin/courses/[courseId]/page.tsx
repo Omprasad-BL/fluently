@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
+import Image from "next/image";
 
 interface Course {
   id: number;
@@ -89,7 +90,7 @@ export default function EditCoursePage() {
             required
           />
           {course.imageSrc && (
-            <img
+            <Image
               src={course.imageSrc}
               alt="Preview"
               className="w-32 h-32 mt-2 object-cover rounded"
