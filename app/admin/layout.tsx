@@ -5,10 +5,12 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils"; // helper for conditional classes
 
 const navItems = [
+  {href:"/admin#/courses",label:"Operations"},
   { href: "/admin/dashboard", label: "Dashboard" },
   { href: "/admin/users", label: "Users" },
   { href: "/admin/courses", label: "Courses" },
   { href: "/admin/reports", label: "Reports" },
+  {href:"/learn",label:"Try as User"}
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {

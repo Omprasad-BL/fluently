@@ -11,7 +11,7 @@ export default function NotFound() {
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 px-4 text-center">
       {/* 🔽 Replace `YOUR_IMAGE_SRC_HERE` with your SVG/PNG */}
       <Image
-        src="/404.svg"
+        src="/404.svg" height={72} width={72}
         alt="Not Found Illustration"
         className="w-72 h-72 object-contain mb-6"
       />

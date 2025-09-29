@@ -84,7 +84,7 @@ export const ChallengeOptionCreate = () => {
         <TextInput source="imageSrc" />{" "}
         {/* filled automatically after upload */}
         <FileInput source="imageFile" label="Upload image" accept="image/*">
-          <ImageField source="src" title="preview" />
+          <ImageField source="src"  title="preview" />
         </FileInput>
         {/* If you also want admin to upload audio:
         <FileInput source="audioFile" label="Upload audio" accept="audio/*">

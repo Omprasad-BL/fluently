@@ -15,6 +15,7 @@ import { lessons, units as unitsSchema, userSubscription } from "@/db/schema";
 import { Promo } from "@/components/promo";
 import { Quests } from "@/components/quests";
 import { auth } from "@clerk/nextjs";
+import { updateUserLastActive } from "@/actions/user-progress";
 
 const LearnPage = async () => {
   const userSubscriptionData = getUserSubscription();
@@ -53,6 +54,7 @@ const LearnPage = async () => {
   if (!courseProgress) {
     redirect("/courses");
   }
+    updateUserLastActive(userProgress?.userId)
 
   return (
     <div className="flex flex-row-reverse gap-[48px] px-6">

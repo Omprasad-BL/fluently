@@ -284,15 +284,25 @@ export const Card = ({
   imageSrc,
   onClick,
   disabled,
+  active,
 }: Props) => {
   return (
     <div
       onClick={() => onClick(id)}
       className={cn(
         "relative overflow-hidden flex flex-col md:flex-row border-2 rounded-xl border-b-4 hover:shadow-md transition-all duration-300 cursor-pointer active:border-b-2 min-h-[200px] max-w-[520px] w-full bg-white group",
-        disabled && "pointer-events-none opacity-50"
+        disabled && "pointer-events-none opacity-50",
+        active
+          ? "border-green-500 shadow-[0_0_15px_rgba(34,197,94,0.5)]"
+          : "border-slate-200"
       )}
     >
+      {active && (
+        <div className="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded">
+          Active
+        </div>
+      )}
+
       {/* 🌟 Background Transparent Rotated Image with hover animation */}
       <div className="absolute inset-0 z-0 pointer-events-none transition-all duration-700 ease-in-out opacity-10 scale-100 rotate-[15deg] group-hover:scale-110 group-hover:rotate-[25deg] group-hover:opacity-50">
         <div className="w-full h-full border  rounded-xl">

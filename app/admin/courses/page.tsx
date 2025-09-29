@@ -90,13 +90,18 @@ export default function AdminCoursesPage() {
                   key={course.id}
                   className="hover:bg-gray-50 transition-colors"
                 >
+                
                   <td className="px-4 py-3 border-b align-middle">
-                    <Image
-                      src={course.imageSrc}
-                      alt="course"
-                      className="w-10 h-10 rounded object-cover"
-                    />
+                    <div className="w-10 h-10 relative">
+                      <Image
+                        src={course.imageSrc}
+                        alt="course"
+                        fill
+                        className="rounded object-cover"
+                      />
+                    </div>
                   </td>
+
                   <td className="px-4 py-3 border-b align-middle font-medium text-gray-800">
                     {course.title}
                   </td>
@@ -107,7 +112,9 @@ export default function AdminCoursesPage() {
                     <div className="flex justify-center gap-2">
                       <button
                         className="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-xs"
-                        onClick={() => router.push(`/admin/courses/${course.id}`)}
+                        onClick={() =>
+                          router.push(`/admin/courses/${course.id}`)
+                        }
                       >
                         Edit
                       </button>

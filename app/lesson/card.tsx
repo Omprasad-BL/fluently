@@ -199,7 +199,7 @@ export const Card = ({
       {/* {audio} */}
       {imageSrc && (
         <div className="relative aspect-square mb-4 max-h-[80px] lg:max-h-[150px] w-full ">
-          <Image src={imageSrc} alt={text} className="object-cover w-full h-full" />
+          <Image src={imageSrc} alt={text} fill className="object-cover w-full h-full" />
         </div>
       )}
       <div

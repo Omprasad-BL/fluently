@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { cn } from "@/lib/utils";
 
 interface Report {
   id: number;
@@ -46,7 +47,15 @@ export default function AdminReportsPage() {
           </thead>
           <tbody>
             {reports.map((r) => (
-              <tr key={r.id} className="hover:bg-gray-50">
+              <tr key={r.id} 
+              // className="hover:bg-gray-50" 
+              
+               className={cn(
+              "hover:bg-gray-50",
+                r.status === "resolved" && "bg-green-100",
+                r.status==="pending" && "bg-orange-200"
+              )}
+            >
                 <td className="p-2 border">{r.id}</td>
                 <td className="p-2 border">{r.title}</td>
                 <td className="p-2 border truncate max-w-[250px]">{r.description}</td>

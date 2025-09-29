@@ -93,7 +93,9 @@ export default function EditCoursePage() {
             <Image
               src={course.imageSrc}
               alt="Preview"
-              className="w-32 h-32 mt-2 object-cover rounded"
+              height={32}
+              width={32}
+              className="mt-2 object-cover rounded"
             />
           )}
         </div>

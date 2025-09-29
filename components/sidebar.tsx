@@ -4,10 +4,12 @@ import Image from "next/image";
 import { SidebarItem } from "./sidebar-item";
 import { ClerkLoading, ClerkLoaded, UserButton } from "@clerk/nextjs";
 import { Loader } from "lucide-react";
+import { getIsAdmin } from "@/lib/admin";
 type Props = {
   className?: string;
 };
-export const Sidebar = ({ className }: Props) => {
+export const Sidebar = async({ className }: Props) => {
+   const isAdmin=await getIsAdmin();
   return (
     <div
       className={cn(
@@ -34,6 +36,11 @@ export const Sidebar = ({ className }: Props) => {
         <SidebarItem label="Quests" href="/quests" iconSrc="/quests.svg" />
         <SidebarItem label="Shop" href="/shop" iconSrc="/shop.svg" />
         <SidebarItem label="Report" href="/reportProblem" iconSrc="/report.svg" />
+        {
+          isAdmin?<SidebarItem label="Admin" href="/admin" iconSrc="/admin.svg" />:""
+        }
+        
+
       </div>
       <div className="p-4">
         <ClerkLoading>

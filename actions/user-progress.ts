@@ -207,3 +207,18 @@ export const refillHearts = async () => {
   revalidatePath("/leaderboard");
 };
 
+
+
+export async function updateUserLastActive(userId: string) {
+  try {
+    await db
+      .update(userProgress)
+      .set({ updatedAt: new Date() })
+      .where(eq(userProgress.userId, userId));
+
+    return { success: true };
+  } catch (err) {
+    console.error("Failed to update user last active:", err);
+    return { success: false, error: "Database update failed" };
+  }
+}

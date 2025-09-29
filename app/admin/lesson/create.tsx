@@ -5,6 +5,7 @@ import {
   ReferenceInput,
   NumberInput,
   required,
+  SelectInput,
 } from "react-admin";
 import { Button } from "@mui/material";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
@@ -26,8 +27,15 @@ export const LessonCreate = () => {
           Back
         </Button>
         <TextInput source="title" validate={[required()]} label="Title" />
+        <ReferenceInput source="unitId" reference="units" label="Unit">
+          <SelectInput
+            optionText={(record) =>
+              `${record.title} (${record.courseTitle ?? "Unknown"})`
+            }
+          />
+        </ReferenceInput>
 
-        <ReferenceInput source="unitId" reference="units " />
+        {/* <ReferenceInput source="unitId" reference="units" /> */}
         <NumberInput source="order" validate={[required()]} label="Order" />
       </SimpleForm>
     </Create>

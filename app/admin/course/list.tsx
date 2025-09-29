@@ -7,10 +7,8 @@ export const CourseList=()=>{
             <Datagrid rowClick="edit">
                 <TextField source="id"/>
                 <TextField source="title"/>
-                <TextField source="imageSrc"/>
+                {/* <TextField source="imageSrc"/> */}
                 <TruncatedUrlField source="imageSrc" />
-                
-
             </Datagrid>
         </List>
     )

@@ -54,13 +54,13 @@ export default function DashboardPage() {
       </div>
 
       {/* Top-level metrics */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 mb-6">
         <Card>
           <CardHeader>
-             <CardTitle className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-blue-500" />
-                Users
-              </CardTitle>
+            <CardTitle className="flex items-center gap-2">
+              <Users className="w-5 h-5 text-blue-500" />
+              Users
+            </CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-2xl font-bold">{stats.users}</p>
@@ -70,9 +70,9 @@ export default function DashboardPage() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-green-500" />
-                Active Users
-              </CardTitle>
+              <Users className="w-5 h-5 text-green-500" />
+              Active Users
+            </CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-2xl font-bold">{stats.activeUsers}</p>
@@ -81,10 +81,10 @@ export default function DashboardPage() {
 
         <Card>
           <CardHeader>
-             <CardTitle className="flex items-center gap-2">
-                <BookOpen className="w-5 h-5 text-green-500" />
-                Courses
-              </CardTitle>
+            <CardTitle className="flex items-center gap-2">
+              <BookOpen className="w-5 h-5 text-green-500" />
+              Courses
+            </CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-2xl font-bold">{stats.courses}</p>
@@ -94,10 +94,23 @@ export default function DashboardPage() {
         <Card>
           <CardHeader>
             {/* <CardTitle>Total Challenges</CardTitle> */}
-              <CardTitle className="flex items-center gap-2">
-                <Swords className="w-5 h-5 text-blue-500" />
-                Courses
-              </CardTitle>
+            <CardTitle className="flex items-center gap-2">
+              <Swords className="w-5 h-5 text-blue-500" />
+              Units
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-2xl font-bold">{stats.units}</p>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader>
+            {/* <CardTitle>Total Challenges</CardTitle> */}
+            <CardTitle className="flex items-center gap-2">
+              <Swords className="w-5 h-5 text-blue-500" />
+              Challenges
+            </CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-2xl font-bold">{stats.challenges}</p>
@@ -203,9 +216,9 @@ export default function DashboardPage() {
 
       {/* Reports + Popular Courses */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-        <Card className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-lg rounded-lg p-4 flex justify-between items-center">
+        {/* <Card className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-lg rounded-lg p-4 flex justify-between items-center">
           <div>
-            <CardTitle>Total Reports</CardTitle>
+            <CardTitle>Total Reports By Users Past One year</CardTitle>
             <p className="text-3xl font-extrabold">{stats.reports}</p>
             <p className="text-sm text-white/80 mt-1 flex items-center gap-1">
               ▲ 12% from last week
@@ -226,7 +239,33 @@ export default function DashboardPage() {
               />
             </svg>
           </div>
-        </Card>
+        </Card> */}
+       <Card className="shadow-md rounded-xl p-6 flex items-center justify-start gap-6 bg-white">
+  <div className="flex-1">
+    <CardTitle className="text-gray-700">Total Reports (Past 1 Year)</CardTitle>
+    <p className="text-4xl font-extrabold text-gray-900 mt-2">{stats.reports}</p>
+    <p className="text-sm text-green-600 mt-1 flex items-center gap-1">
+      ▲ 12% from last week
+    </p>
+  </div>
+  <div className="p-4 mr-6 rounded-full bg-indigo-100 flex items-center justify-center">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-8 h-8 text-indigo-600"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={2}
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M9 17h6m-6-4h6m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h7l5 5v11a2 2 0 01-2 2z"
+      />
+    </svg>
+  </div>
+</Card>
+
 
         <Card>
           <CardHeader>

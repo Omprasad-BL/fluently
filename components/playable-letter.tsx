@@ -34,7 +34,9 @@ export const PlayableLetter = ({ letter, name, pronunciation, className }: Props
           headers: {
             'Content-Type': 'application/json',
           },
-          body: JSON.stringify({ text: textToSpeak }),
+          body: JSON.stringify({ text: textToSpeak ,
+            // language_code:"ru", // e.g. "ru" for Russian, "es" for Spanish
+          }),
         });
 
         if (!response.ok) {

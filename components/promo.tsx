@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export const Promo = () => {
   return (
-    <div className="border-2 rounded-xl p-4 space-y-6 mb-6">
+    <div className="border-2 rounded-xl p-4 space-y-6 mb-6 ">
       {/* Upgrade to Pro Block */}
       <div className="space-y-2">
         <Image src="/super.svg" alt="Pro" width={50} height={50} />
@@ -55,8 +55,8 @@ export const Promo = () => {
       {/* <hr  */}
 
       {/* Learning Insights Block */}
-      <div className="space-y-2">
-        <div className="flex items-center gap-x-2">
+      <div className="space-y-2 ">
+        <div className="flex items-center gap-x-2 ">
           <Image src="/insight.svg" alt="Insights" width={26} height={26} />
           <h3 className="font-bold text-lg">Learning Insights</h3>
         </div>

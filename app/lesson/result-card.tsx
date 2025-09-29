@@ -1,11 +1,17 @@
+"use server"
+import { getUserSubscription } from "@/db/queries";
+import { userSubscription } from "@/db/schema";
 import { cn } from "@/lib/utils";
+import { InfinityIcon } from "lucide-react";
 
 type Props = {
   value: number;
   variant: "points" | "hearts";
 };
 
-export const ResultCard = ({ value, variant }: Props) => {
+export const ResultCard = async({ value, variant }: Props) => {
+   const  userSubscription= await getUserSubscription();
+    const isPro = !!userSubscription?.isActive;
   return (
     <div
       className={cn(
@@ -30,7 +36,8 @@ export const ResultCard = ({ value, variant }: Props) => {
            variant==="points"&&"text-orange-500"
         )}
       >
-        {value}
+        {/* {value} */}
+        {isPro?<InfinityIcon className="h-4 w-4 stroke-[3]"/> : value}
       </div>
     </div>
   );

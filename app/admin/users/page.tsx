@@ -87,7 +87,9 @@ export default function AdminUsersPage() {
                   <Image
                     src={u.userImageSrc}
                     alt="avatar"
-                    className="w-8 h-8 rounded-full"
+                    className="rounded-full"
+                    height={40}
+                    width={40}
                   />
                 </td>
                 <td className="p-2 border">{u.userName}</td>

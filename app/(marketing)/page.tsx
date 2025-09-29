@@ -26,13 +26,10 @@ export default function Home() {
             <Loader className="h-5 w-5 text-muted-foreground animate-spin" />
           </ClerkLoading>
           <ClerkLoaded>
-
             {/* user login */}
             <SignedOut>
               <SignUpButton
                 mode="modal"
-                // afterSignInUrl="/learn"
-                // afterSignUpUrl="/learn"
               >
                 <Button size="lg" variant="secondary" className="w-full">
                   Get Started
@@ -40,8 +37,6 @@ export default function Home() {
               </SignUpButton>
               <SignInButton
                 mode="modal"
-                // afterSignInUrl="/learn"
-                // afterSignUpUrl="/learn"
               >
                 <Button size="lg" variant="primaryOutline" className="w-full">
                   I already have an account

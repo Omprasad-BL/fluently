@@ -1,6 +1,7 @@
 import AdBanner from "@/components/AdBanner";
 import { FeedWrapper } from "@/components/feed-wrapper";
 import { Promo } from "@/components/promo";
+import { LanguageQuoteCard } from "@/components/quotes";
 import { StickyWrapper } from "@/components/sticky-wrapper";
 import { Avatar, AvatarImage } from "@/components/ui/avatar";
 import { UserProgress } from "@/components/user-progress";
@@ -37,6 +38,8 @@ const LeaderboardPage = async () => {
           hasActiveSubscription={isPro}
         />
         {!isPro && <Promo />}
+        {!isPro && <LanguageQuoteCard />}
+        
         {/* TRYING NEW */}
         {!isPro && (
           <AdBanner
